@@ -1,5 +1,5 @@
 # 💫 About Me:
-Or a more recruiter-focused one:<br><br>🔭 Working on real-world Data Analyst portfolio projects<br>👯 Looking to collaborate on business intelligence & analytics projects<br>🌱 Learning Python, SQL, Excel, Power BI & statistics<br>💬 Ask me about data analysis, visualization & reporting<br>⚡ Fun fact: I love finding patterns hidden inside messy datasets
+:<br><br>🔭 Working on real-world Data Analyst portfolio projects<br>👯 Looking to collaborate on business intelligence & analytics projects<br>🌱 Learning Python, SQL, Excel, Power BI & statistics<br>💬 Ask me about data analysis, visualization & reporting<br>⚡ Fun fact: I love finding patterns hidden inside messy datasets
 
 
 ## 🌐 Socials:
